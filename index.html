@@ -104,4 +104,5 @@ $('go').onclick=async()=>{await sound();if(done)done=false;st.classList.add('liv
 let back;
 $('test').onclick=async()=>{await sound();clearTimeout(back);target=Date.now()+10000;done=false;back=setTimeout(()=>{target=new Date(2027,0,1).getTime()},25000)};
 st.addEventListener('click',e=>{if(e.target.tagName!=='BUTTON')burst()});
-</script></body></html>
+</script></html>
+<script>addEventListener('click',()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.({navigationUI:'hide'}).catch(()=>{})},true);</script>
